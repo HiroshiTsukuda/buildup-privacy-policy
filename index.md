@@ -2,6 +2,8 @@
 
 最終更新日: 2026年11月9日
 
+English version: [Privacy Policy](https://bu1ldup.web.app/privacy/en)
+
 Bu1ldUp（BuildUp – Workout Tracker、以下「本アプリ」）と、パーソナルトレーナー向けの Web サービス（https://bu1ldup.web.app 、以下「トレーナー向けサービス」）は、お客様のプライバシーを尊重し、以下の方針に基づき個人情報を取り扱います。1〜6 は本アプリの利用者の方、7 はトレーナー向けサービスをご利用のトレーナーの方についての内容です。
 
 ## 1. 収集する情報
